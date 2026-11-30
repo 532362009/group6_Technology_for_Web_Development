@@ -1,0 +1,260 @@
+/* Group 6 | Final Project Part I | 2026-11-30
+ * He Chenghao (25528590)
+ * Xu Ka Ho (25530339)
+ * Wong Wa yeung (25530751)
+ * Qiu Zekai (24520711)
+ */
+
+/* Define the page colours and dimensions shared by the header and workspace. */
+:root {
+    --page: #f4eeff;
+    --active: #dcd6f7;
+    --accent: #a6b1e1;
+    --ink: #424874;
+    --muted: #5b6180;
+    --paper: #fff;
+    --page-width: 74rem;
+}
+
+/* Keep the local layout predictable with or without the Bootstrap CDN. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+/* Align the brand and the search field along the top of the site. */
+.topbar {
+    background: var(--paper);
+    border-bottom: 1px solid var(--active);
+}
+
+.topbar-inner {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+}
+
+.brand {
+    color: var(--ink);
+    font-size: 1.25rem;
+    font-weight: 700;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.message-search {
+    width: 100%;
+    max-width: 25rem;
+    min-width: 0;
+    padding: .625rem .875rem;
+    border: 1px solid var(--accent);
+    border-radius: .5rem;
+    background: var(--page);
+    font: inherit;
+}
+
+.message-search:disabled {
+    background: var(--page);
+    color: var(--muted);
+    opacity: 1;
+}
+
+.message-search::placeholder {
+    color: var(--muted);
+    opacity: 1;
+}
+
+/* Place the navigation next to a fluid main panel on larger screens. */
+.workspace {
+    display: grid;
+    grid-template-columns: 10rem 1fr;
+    align-items: start;
+    gap: 1.5rem;
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.site-navigation ul {
+    display: grid;
+    gap: .25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-navigation a,
+.site-navigation span {
+    display: block;
+    padding: .625rem .875rem;
+    border-radius: .5rem;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.site-navigation [aria-current],
+.site-navigation a:hover {
+    background: var(--active);
+    font-weight: 700;
+}
+
+.site-navigation [aria-disabled="true"] {
+    color: var(--muted);
+}
+
+/* Give the recent message a distinct surface and readable text hierarchy. */
+.mail-panel {
+    min-width: 0;
+    padding: 2rem;
+    border: 1px solid var(--active);
+    border-radius: 1rem;
+    background: var(--paper);
+    overflow-wrap: break-word;
+}
+
+.mail-panel h1 {
+    margin: 0 0 1.25rem;
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+.message-card {
+    padding: 1rem;
+    border: 1px solid var(--active);
+    border-left: .25rem solid var(--ink);
+    border-radius: .5rem;
+}
+
+.message-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .25rem 1rem;
+    margin-bottom: .375rem;
+    color: var(--muted);
+    font-size: .875rem;
+}
+
+.message-card h2 {
+    margin: 0 0 .25rem;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.message-card p {
+    margin: 0;
+    color: var(--muted);
+}
+
+/* Make message titles, inbox rows, and the return link visibly interactive. */
+.message-subject,
+.message-link,
+.back-link {
+    color: var(--ink);
+}
+
+.message-subject:hover,
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.inbox-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.message-link {
+    display: block;
+    text-decoration: none;
+}
+
+.message-link:hover {
+    background: var(--page);
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding: .375rem .625rem;
+    border: 1px solid var(--accent);
+    border-radius: .375rem;
+    text-decoration: none;
+}
+
+.message-body {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--active);
+}
+
+.message-body p {
+    margin: 0 0 .75rem;
+}
+
+/* Move navigation above the content below the tablet breakpoint. */
+@media (max-width: 767.98px) {
+    .topbar-inner {
+        flex-wrap: wrap;
+        gap: .75rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .workspace {
+        grid-template-columns: 1fr;
+        gap: .75rem;
+        padding: 1rem;
+    }
+
+    .site-navigation ul {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .site-navigation a,
+    .site-navigation span {
+        padding-left: .625rem;
+        padding-right: .625rem;
+    }
+
+    .mail-panel {
+        padding: 1rem;
+    }
+
+    .mail-panel h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Stack header controls and tighten panel spacing on narrow phones. */
+@media (max-width: 575.98px) {
+    .topbar-inner {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .message-search {
+        max-width: none;
+    }
+
+    .workspace,
+    .mail-panel {
+        padding: .875rem;
+    }
+
+    .message-meta {
+        flex-direction: column;
+        gap: .125rem;
+    }
+}
