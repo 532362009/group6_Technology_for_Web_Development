@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- Group 6 | Final Project Part I | 2026-12-01
+     He Chenghao (25528590)
+     Xu Ka Ho (25530339)
+     Wong Wa yeung (25530751)
+     Qiu Zekai (24520711)
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Frequently asked questions | Campus Inbox</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- Site header identifies the project and reserves a place for message search. -->
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="./index.html">Campus Inbox</a>
+            <input class="form-control message-search" type="search" aria-label="Search messages"
+                   placeholder="Search messages" disabled>
+        </div>
+    </header>
+    <!-- End site header. -->
+
+    <div class="workspace">
+        <!-- Primary navigation links the mailbox, support, and account pages. -->
+        <nav class="site-navigation" aria-label="Primary">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./inbox.html">Inbox</a></li>
+                <li><a href="./faq.html" aria-current="page">FAQ</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li><a href="./login.html">Sign in</a></li>
+            </ul>
+        </nav>
+        <!-- End primary navigation. -->
+
+        <!-- Frequently asked questions point readers to the relevant pages. -->
+        <main class="mail-panel">
+            <h1>Frequently asked questions</h1>
+            <section class="faq-entry" aria-labelledby="faq-reading">
+                <h2 id="faq-reading">How do I read a message?</h2>
+                <p>Open the <a href="./inbox.html">Inbox</a> and select a message. Choose Back to inbox to return to the list.</p>
+            </section>
+            <section class="faq-entry" aria-labelledby="faq-account">
+                <h2 id="faq-account">Which email address do I use to register?</h2>
+                <p>Use a Gmail address on the <a href="./register.html">registration page</a>. It will be used for password reset verification.</p>
+            </section>
+            <section class="faq-entry" aria-labelledby="faq-reset">
+                <h2 id="faq-reset">Where can I reset my password?</h2>
+                <p>From Sign in, choose <a href="./forgot-password.html">Forgot password?</a> to open the reset page.</p>
+            </section>
+            <section class="faq-entry" aria-labelledby="faq-contact">
+                <h2 id="faq-contact">Where can I ask for help?</h2>
+                <p>Use the <a href="./contact.html">contact form</a> to enter your name, email address, and question.</p>
+            </section>
+        </main>
+        <!-- End frequently asked questions. -->
+    </div>
+</body>
+</html>

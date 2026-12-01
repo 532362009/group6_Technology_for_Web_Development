@@ -1,4 +1,4 @@
-/* Group 6 | Final Project Part I | 2026-11-30
+/* Group 6 | Final Project Part I | 2026-12-01
  * He Chenghao (25528590)
  * Xu Ka Ho (25530339)
  * Wong Wa yeung (25530751)
@@ -92,8 +92,7 @@ body {
     list-style: none;
 }
 
-.site-navigation a,
-.site-navigation span {
+.site-navigation a {
     display: block;
     padding: .625rem .875rem;
     border-radius: .5rem;
@@ -105,10 +104,6 @@ body {
 .site-navigation a:hover {
     background: var(--active);
     font-weight: 700;
-}
-
-.site-navigation [aria-disabled="true"] {
-    color: var(--muted);
 }
 
 /* Give the recent message a distinct surface and readable text hierarchy. */
@@ -202,6 +197,116 @@ body {
     margin: 0 0 .75rem;
 }
 
+/* Share readable spacing and colours across the account and contact forms. */
+.form-intro {
+    margin: 0 0 1.25rem;
+    color: var(--muted);
+}
+
+.preview-form {
+    display: grid;
+    gap: 1rem;
+    max-width: 36rem;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: .375rem;
+    font-weight: 700;
+}
+
+.form-field .form-control {
+    display: block;
+    width: 100%;
+    padding: .625rem .75rem;
+    border: 1px solid var(--accent);
+    border-radius: .5rem;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.field-hint {
+    display: block;
+    margin-top: .25rem;
+    color: var(--muted);
+}
+
+/* Make the form action and feedback clear with or without the Bootstrap CSS. */
+.form-action {
+    justify-self: start;
+    max-width: 100%;
+    padding: .625rem .875rem;
+    border: 1px solid var(--ink);
+    border-radius: .5rem;
+    background: var(--ink);
+    color: var(--paper);
+    font: inherit;
+    cursor: pointer;
+}
+
+.form-action:hover,
+.form-action:focus-visible {
+    background: var(--muted);
+    color: var(--paper);
+}
+
+.form-action:disabled {
+    opacity: .65;
+    cursor: default;
+}
+
+.form-status {
+    margin: 0;
+    padding: .75rem;
+    border-radius: .5rem;
+    background: var(--page);
+}
+
+.form-status:empty {
+    display: none;
+}
+
+.form-status.is-error {
+    color: #8b2440;
+}
+
+/* Keep related account and help links easy to scan and tap. */
+.page-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+    margin-top: 1.25rem;
+}
+
+.page-links a,
+.faq-entry a {
+    color: var(--ink);
+    text-decoration: underline;
+}
+
+/* Separate FAQ headings and answers without extra controls. */
+.faq-entry + .faq-entry {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--active);
+}
+
+.faq-entry h2 {
+    margin: 0 0 .375rem;
+    font-size: 1.125rem;
+    line-height: 1.3;
+}
+
+.faq-entry p {
+    margin: 0;
+    color: var(--muted);
+}
+
 /* Move navigation above the content below the tablet breakpoint. */
 @media (max-width: 767.98px) {
     .topbar-inner {
@@ -222,8 +327,7 @@ body {
         flex-wrap: wrap;
     }
 
-    .site-navigation a,
-    .site-navigation span {
+    .site-navigation a {
         padding-left: .625rem;
         padding-right: .625rem;
     }
