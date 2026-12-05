@@ -3,7 +3,7 @@
  * Group 6 | Final Project Part II | 2026-12-02
  * He Chenghao (25528590)
  * Xu Ka Ho (25530339)
- * Wong Wa yeung (25530751)
+ * WONG WA YEUNG (25530751)
  * Qiu Zekai (24520711)
  */
 // Output the shared header for the title, active link and search text.
@@ -29,6 +29,7 @@ function page_start($title, $active, $search = '', $useForms = false) {
           rel="stylesheet"
           integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
           crossorigin="anonymous">
+    <link rel="icon" type="image/png" href="./img/omail-mark.png">
     <link rel="stylesheet" href="./css/style.css">
     <?php if ($useForms): ?>
     <script src="./js/forms.js" defer></script>

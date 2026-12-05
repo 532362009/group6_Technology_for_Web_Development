@@ -1,9 +1,9 @@
 <?php
 /*
- * Group 6 | Final Project Part II | 2026-12-02
+ * Group 6 | Final Project Part II | 2026-12-03
  * He Chenghao (25528590)
  * Xu Ka Ho (25530339)
- * Wong Wa yeung (25530751)
+ * WONG WA YEUNG (25530751)
  * Qiu Zekai (24520711)
  */
 require __DIR__ . '/includes/app.php';
@@ -15,7 +15,9 @@ if (isset($_SESSION['username'])) {
 $email = '';
 $error = '';
 $registered = !empty($_SESSION['registered']);
+$passwordChanged = !empty($_SESSION['password_changed']);
 unset($_SESSION['registered']);
+unset($_SESSION['password_changed']);
 
 // Verify the password against the matching user node in data/users.xml.
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -49,6 +51,8 @@ page_start('Sign in', 'login.php', '', true);
 <h1>Sign in</h1>
 <?php if ($registered): ?>
     <p role="status">Your account was created. Sign in to continue.</p>
+<?php elseif ($passwordChanged): ?>
+    <p role="status">Your password has been changed. Sign in with your new password.</p>
 <?php endif; ?>
 <form class="preview-form" method="post" action="./login.php" data-server>
     <input type="hidden" name="form_token" value="<?= h(form_token()) ?>">
