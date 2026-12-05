@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- Group 6 | Final Project Part I | 2026-12-02
+     He Chenghao (25528590)
+     Xu Ka Ho (25530339)
+     Wong Wa yeung (25530751)
+     Qiu Zekai (24520711)
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Create an account | Omail</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+          crossorigin="anonymous">
+    <link rel="icon" type="image/png" href="./img/omail-mark.png">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/forms.js" defer></script>
+</head>
+<body>
+    <!-- Site header identifies the project and reserves a place for message search. -->
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">O</span><span>Omail</span></a>
+            <input class="form-control message-search" type="search" aria-label="Search messages"
+                   placeholder="Search messages" disabled>
+        </div>
+    </header>
+    <!-- End site header. -->
+
+    <div class="workspace">
+        <!-- Primary navigation links the mailbox, support, and account pages. -->
+        <nav class="site-navigation" aria-label="Primary">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./inbox.html">Inbox</a></li>
+                <li><a href="./faq.html">FAQ</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li><a href="./login.html" aria-current="location">Sign in</a></li>
+            </ul>
+        </nav>
+        <!-- End primary navigation. -->
+
+        <!-- Registration preview checks the fields that will be used to create an account. -->
+        <main class="mail-panel">
+            <h1>Create an account</h1>
+            <p class="form-intro">Use a Gmail address so you can request a password reset after registration.</p>
+            <form class="preview-form" method="post"
+                  data-preview="Form checked. Account creation will be available when the server is connected.">
+                <div class="form-field">
+                    <label for="register-username">Username</label>
+                    <input class="form-control" id="register-username" name="username" type="text"
+                           autocomplete="nickname" minlength="3" maxlength="30" pattern="[A-Za-z0-9_]{3,30}"
+                           aria-describedby="username-hint" required>
+                    <small id="username-hint" class="field-hint">Use 3 to 30 letters, digits or underscores.</small>
+                </div>
+                <div class="form-field">
+                    <label for="register-email">Gmail address</label>
+                    <input class="form-control" id="register-email" name="email" type="email" autocomplete="email"
+                           placeholder="name@gmail.com" data-gmail required>
+                </div>
+                <div class="form-field">
+                    <label for="register-password">Password</label>
+                    <input class="form-control" id="register-password" name="password" type="password"
+                           autocomplete="new-password" minlength="8" maxlength="72"
+                           aria-describedby="register-password-hint" data-password-rules required>
+                    <small id="register-password-hint" class="field-hint">Use at least 8 characters, with an uppercase letter, a lowercase letter and a digit.</small>
+                </div>
+                <div class="form-field">
+                    <label for="register-confirm">Confirm password</label>
+                    <input class="form-control" id="register-confirm" name="confirm-password" type="password"
+                           autocomplete="new-password" minlength="8" required>
+                </div>
+                <button class="btn form-action" type="submit" disabled>Check registration form</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+            <div class="page-links">
+                <a href="./login.html">Back to sign in</a>
+            </div>
+        </main>
+        <!-- End registration preview. -->
+    </div>
+</body>
+</html>

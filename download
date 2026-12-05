@@ -1,0 +1,6 @@
+/data/users.lock
+/data/users-*
+/data/contacts.lock
+/data/contacts-*
+/data/gmail-mail-config.php
+/vendor/

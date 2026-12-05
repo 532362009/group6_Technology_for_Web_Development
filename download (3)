@@ -1,0 +1,2 @@
+# Only PHP should access Omail's data files on disk.
+Require all denied

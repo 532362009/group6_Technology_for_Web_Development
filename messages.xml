@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Omail sample records are arranged from newest to oldest. -->
+<messages>
+    <message id="1">
+        <sender>Web Development Team</sender>
+        <subject>Web Development — Project Reminder</subject>
+        <date>2026-11-30</date>
+        <preview>Review the homepage layout before the next group meeting.</preview>
+        <body>
+            <paragraph>Review the homepage layout before the next group meeting.</paragraph>
+            <paragraph>Please bring feedback on how the navigation and message list look on desktop and mobile.</paragraph>
+        </body>
+    </message>
+    <message id="2">
+        <sender>Campus Library</sender>
+        <subject>Library study rooms</subject>
+        <date>2026-11-29</date>
+        <preview>Study space is available for group work this week.</preview>
+        <body>
+            <paragraph>Use the library booking desk to reserve a study room for your group.</paragraph>
+        </body>
+    </message>
+    <message id="3">
+        <sender>Student Services</sender>
+        <subject>Campus activities update</subject>
+        <date>2026-11-28</date>
+        <preview>Check the activities board for this week's events.</preview>
+        <body>
+            <paragraph>The activities board lists upcoming clubs and student events.</paragraph>
+        </body>
+    </message>
+</messages>
