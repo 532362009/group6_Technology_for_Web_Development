@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<faqs>
+    <faq id="reading">
+        <question>How do I read a message?</question>
+        <answer>
+            <before>Open the </before>
+            <link page="inbox.php">Inbox</link>
+            <after> and select a message. Choose Back to inbox to return to the list.</after>
+        </answer>
+    </faq>
+    <faq id="account">
+        <question>Which email address do I use to register?</question>
+        <answer>
+            <before>Use a Gmail address on the </before>
+            <link page="register.php">registration page</link>
+            <after>.</after>
+        </answer>
+    </faq>
+    <faq id="reset">
+        <question>Where can I find the password reset page?</question>
+        <answer>
+            <before>From Sign in, choose </before>
+            <link page="forgot-password.php">Forgot password?</link>
+            <after> to open the reset page.</after>
+        </answer>
+    </faq>
+    <faq id="contact">
+        <question>Where can I ask for help?</question>
+        <answer>
+            <before>Use the </before>
+            <link page="contact.php">contact form</link>
+            <after> to enter your name, email address, and question.</after>
+        </answer>
+    </faq>
+</faqs>

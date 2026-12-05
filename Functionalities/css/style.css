@@ -1,15 +1,18 @@
-/* Group 6 | Final Project Part II | 2026-12-02
+/* Group 6 | Final Project Part II | 2026-12-03
  * He Chenghao (25528590)
  * Xu Ka Ho (25530339)
- * Wong Wa yeung (25530751)
+ * WONG WA YEUNG (25530751)
  * Qiu Zekai (24520711)
  */
 
-/* Define the page colours and dimensions shared by the header and workspace. */
+/* Use a pastel-purple Color Hunt palette for surfaces and keep dark text for contrast.
+ * https://colorhunt.co/palettes/pastel-purple (#F5EFFF, #E5D9F2, #CDC1FF, #A594F9)
+ */
 :root {
-    --page: #f6f5fa;
-    --active: #eee9ff;
-    --accent: #d9d3e8;
+    --page: #f5efff;
+    --active: #e5d9f2;
+    --accent: #cdc1ff;
+    --focus: #a594f9;
     --line: #e9e5f1;
     --ink: #252039;
     --muted: #625b76;
@@ -17,6 +20,12 @@
     --brand-dark: #3d3075;
     --paper: #fff;
     --page-width: 78rem;
+}
+
+/* Keep the keyboard focus visible on buttons, links and form controls. */
+:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
 }
 
 /* Keep the local layout predictable with or without the Bootstrap CDN. */

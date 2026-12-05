@@ -3,7 +3,7 @@
  * Group 6 | Final Project Part II | 2026-12-02
  * He Chenghao (25528590)
  * Xu Ka Ho (25530339)
- * Wong Wa yeung (25530751)
+ * WONG WA YEUNG (25530751)
  * Qiu Zekai (24520711)
  */
 
@@ -20,6 +20,15 @@ function valid_email($email) {
 // Take a normalized address and return whether it uses the Gmail domain.
 function valid_gmail($email) {
     return valid_email($email) && substr($email, -10) === '@gmail.com';
+}
+
+// Return whether the given text is nonblank, within the character limit and safe in XML.
+function valid_xml_text($text, $maxLength) {
+    if (preg_match('/\A.{1,' . $maxLength . '}\z/us', $text) !== 1 || preg_match('/\S/u', $text) !== 1) {
+        return false;
+    }
+    // XML allows tabs and line breaks but rejects these control characters.
+    return preg_match('/[\x00-\x08\x0B\x0C\x0E-\x1F\x{FFFE}\x{FFFF}]/u', $text) === 0;
 }
 
 // Take a trimmed username and return whether it follows the registration rules.

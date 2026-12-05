@@ -3,7 +3,7 @@
  * Group 6 | Final Project Part II | 2026-12-02
  * He Chenghao (25528590)
  * Xu Ka Ho (25530339)
- * Wong Wa yeung (25530751)
+ * WONG WA YEUNG (25530751)
  * Qiu Zekai (24520711)
  */
 require __DIR__ . '/includes/app.php';
